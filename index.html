@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <a href="https://artify.com" target="_blank">Artify | Artist Supplies Store</a>
+</head>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+ <a href="#home" class="logo">
+  <i class="fa-solid fa-palette"></i> Artify
+ </a>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+ </nav>
+
+ <div class="nav-icons">
+  <div class="search-box">
+   <input type="text" id="searchInput" placeholder="Search products...">
+   <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+  <button class="icon-btn" onclick="openCart()">
+   <i class="fa-solid fa-cart-shopping"></i>
+   <span id="cartCount">0</span>
+  </button>
+ </div>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+ <div class="hero-content">
+  <span class="small-title">CREATE • INSPIRE • EXPLORE</span>
+  <h1>Everything You Need<br>To <span>Create Art.</span></h1>
+  <p>Discover premium art supplies for sketching, painting, drawing and every creative idea in between.</p>
+  <div class="hero-buttons">
+   <a href="#products" class="primary-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+   <a href="#categories" class="secondary-btn">Explore Categories</a>
+  </div>
+ </div>
+
+ <div class="hero-art">
+  <div class="artist-circle"><i class="fa-solid fa-palette"></i></div>
+  <div class="floating-card card-one"><i class="fa-solid fa-pencil"></i></div>
+  <div class="floating-card card-two"><i class="fa-solid fa-paintbrush"></i></div>
+ </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+ <div class="section-heading">
+  <span>SHOP BY CATEGORY</span>
+  <h2>Find Your Creative Tools</h2>
+ </div>
+
+ <div class="category-grid">
+  <div class="category-card"><div class="category-icon"><i class="fa-solid fa-pencil"></i></div><h3>Pencils</h3><p>Sketch & Draw</p></div>
+  <div class="category-card"><div class="category-icon"><i class="fa-solid fa-paintbrush"></i></div><h3>Paints</h3><p>Bring Colors Alive</p></div>
+  <div class="category-card"><div class="category-icon"><i class="fa-solid fa-brush"></i></div><h3>Brushes</h3><p>Paint With Detail</p></div>
+  <div class="category-card"><div class="category-icon"><i class="fa-solid fa-book"></i></div><h3>Sketchbooks</h3><p>Capture Ideas</p></div>
+  <div class="category-card"><div class="category-icon"><i class="fa-solid fa-image"></i></div><h3>Canvas</h3><p>Perfect Surfaces</p></div>
+ </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+ <div class="section-heading">
+  <span>OUR COLLECTION</span>
+  <h2>Popular Art Supplies</h2>
+  <p>Quality tools selected for artists, students and creators.</p>
+ </div>
+
+ <div class="product-grid" id="productGrid">
+
+  <article class="product-card" data-name="professional pencil set">
+   <div class="product-image">
+    <span class="sale">SALE</span>
+    <img src="images/pencil.jpg" alt="Professional Pencil Set">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Drawing</span>
+    <h3>Professional Pencil Set</h3>
+    <div class="rating">★★★★★ <span>(128)</span></div>
+    <div class="price"><strong>₹499</strong><del>₹699</del></div>
+    <button class="add-cart" onclick="addToCart('Professional Pencil Set',499)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="watercolor paint set">
+   <div class="product-image">
+    <span class="sale">20% OFF</span>
+    <img src="images/paint.jpg" alt="Watercolor Paint Set">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Painting</span>
+    <h3>Watercolor Paint Set</h3>
+    <div class="rating">★★★★★ <span>(99)</span></div>
+    <div class="price"><strong>₹599</strong><del>₹749</del></div>
+    <button class="add-cart" onclick="addToCart('Watercolor Paint Set',599)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="artist brush set">
+   <div class="product-image">
+    <img src="images/brush.jpg" alt="Artist Brush Set">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Brushes</span>
+    <h3>Artist Brush Set</h3>
+    <div class="rating">★★★★☆ <span>(76)</span></div>
+    <div class="price"><strong>₹399</strong><del>₹499</del></div>
+    <button class="add-cart" onclick="addToCart('Artist Brush Set',399)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="premium sketchbook">
+   <div class="product-image">
+    <img src="images/sketchbook.jpg" alt="Premium Sketchbook">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Paper</span>
+    <h3>Premium Sketchbook</h3>
+    <div class="rating">★★★★★ <span>(152)</span></div>
+    <div class="price"><strong>₹297</strong><del>₹399</del></div>
+    <button class="add-cart" onclick="addToCart('Premium Sketchbook',299)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="professional marker set">
+   <div class="product-image">
+    <span class="sale">NEW</span>
+    <img src="images/marker.jpg" alt="Professional Marker Set">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Markers</span>
+    <h3>Professional Marker Set</h3>
+    <div class="rating">★★★★★ <span>(88)</span></div>
+    <div class="price"><strong>₹499</strong><del>₹999</del></div>
+    <button class="add-cart" onclick="addToCart('Professional Marker Set',499)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="artist canvas board">
+   <div class="product-image">
+    <img src="images/canvas.jpg" alt="Artist Canvas Board">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Canvas</span>
+    <h3>Artist Canvas Board</h3>
+    <div class="rating">★★★★☆ <span>(64)</span></div>
+    <div class="price"><strong>₹378</strong><del>₹599</del></div>
+    <button class="add-cart" onclick="addToCart('Artist Canvas Board',378)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="oil color set">
+   <div class="product-image">
+    <span class="sale">HOT</span>
+    <img src="images/colorset.jpg" alt="Oil Color Set">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Colors</span>
+    <h3>Oil Color Set</h3>
+    <div class="rating">★★★★★ <span>(112)</span></div>
+    <div class="price"><strong>₹499</strong><del>₹1,099</del></div>
+    <button class="add-cart" onclick="addToCart('Oil Color Set',499)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+  <article class="product-card" data-name="artist paint palette">
+   <div class="product-image">
+    <img src="images/palette.jpg" alt="Artist Paint Palette">
+    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+   </div>
+   <div class="product-info">
+    <span class="product-category">Accessories</span>
+    <h3>Artist Paint Palette</h3>
+    <div class="rating">★★★★☆ <span>(53)</span></div>
+    <div class="price"><strong>₹ 1,152</strong><del>₹3,499</del></div>
+    <button class="add-cart" onclick="addToCart('Artist Paint Palette',1,152)">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<!-- OFFER -->
+<div class="offer">
+ <div>
+  <span>LIMITED TIME OFFER</span>
+  <h2>Create More.<br>Spend Less.</h2>
+  <p>Get up to 30% OFF on selected artist supplies.</p>
+  <a href="#products" class="primary-btn">Shop Offers</a>
+ </div>
+ <div class="offer-icon">🎨</div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+ <div class="about-image"><div class="about-circle">🎨</div></div>
+ <div class="about-content">
+  <span>ABOUT ARTIFY</span>
+  <h2>Your Creativity<br>Starts Here.</h2>
+  <p>Artify is an online destination for artists, students and creative minds. We bring together quality drawing and painting supplies in one place.</p>
+  <div class="features">
+   <div><i class="fa-solid fa-check"></i>Premium Quality</div>
+   <div><i class="fa-solid fa-check"></i>Affordable Prices</div>
+   <div><i class="fa-solid fa-check"></i>Fast Delivery</div>
+   <div><i class="fa-solid fa-check"></i>Artist Friendly</div>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+ <div class="footer-content">
+  <div class="footer-brand">
+   <div class="logo"><i class="fa-solid fa-palette"></i> Artify</div>
+   <p>Everything you need to turn imagination into art.</p>
+   <div class="socials">
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+   </div>
+  </div>
+  <div class="footer-column">
+   <h3>Shop</h3>
+   <a href="#products">Pencils</a>
+   <a href="#products">Paints</a>
+   <a href="#products">Brushes</a>
+   <a href="#products">Sketchbooks</a>
+  </div>
+  <div class="footer-column">
+   <h3>Help</h3>
+   <a href="#contact">Shipping</a>
+   <a href="#contact">Returns</a>
+   <a href="#contact">FAQs</a>
+   <a href="#contact">Support</a>
+  </div>
+  <div class="footer-column">
+   <h3>Contact</h3>
+   <p><i class="fa-solid fa-envelope"></i> hello@artify.com</p>
+   <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+  </div>
+ </div>
+ <div class="copyright">© 2026 Artify. Made for creative minds.</div>
+</footer>
+
+<!-- CART -->
+<div class="cart-overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+ <div class="cart">
+  <div class="cart-header">
+   <h2>Your Cart</h2>
+   <button onclick="closeCart()"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div id="cartItems" class="cart-items">
+   <p class="empty-cart">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+   <div class="total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+   <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+  </div>
+ </div>
+</div>
+
+<!-- PRODUCT VIEW -->
+<div class="product-modal" id="productModal" onclick="if(event.target===this)closeProductView()">
+ <div class="product-modal-content">
+  <button class="close-modal" onclick="closeProductView()">&times;</button>
+  <img id="viewProductImage" src="" alt="Selected product">
+  <div class="view-details">
+   <span class="product-category" id="viewProductCategory"></span>
+   <h2 id="viewProductName"></h2>
+   <div class="rating">★★★★★ <span>Artist supplies collection</span></div>
+   <h3 id="viewProductPrice"></h3>
+   <p id="viewProductDescription">Quality art supplies selected for artists, students and creative minds. Perfect for your next creative project.</p>
+   <button id="viewAddCart" class="add-cart">Add to Cart <i class="fa-solid fa-cart-plus"></i></button>
+   <button id="viewBuyNow" class="checkout-btn" style="margin-top:10px">Buy Now</button>
+  </div>
+ </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const cart=[];
+
+const products=[
+ {name:"Professional Pencil Set",price:499,image:"images/pencil.jpg",category:"Drawing"},
+ {name:"Watercolor Paint Set",price:599,image:"images/paint.jpg",category:"Painting"},
+ {name:"Artist Brush Set",price:399,image:"images/brush.jpg",category:"Brushes"},
+ {name:"Premium Sketchbook",price:299,image:"images/sketchbook.jpg",category:"Paper"},
+ {name:"Professional Marker Set",price:799,image:"images/marker.jpg",category:"Markers"},
+ {name:"Artist Canvas Board",price:449,image:"images/canvas.jpg",category:"Canvas"},
+ {name:"Oil Color Set",price:899,image:"images/colorset.jpg",category:"Colors"},
+ {name:"Artist Paint Palette",price:249,image:"images/palette.jpg",category:"Accessories"}
+];
+
+function showToast(message){
+ const toast=document.getElementById("toast");
+ toast.textContent=message;
+ toast.style.display="block";
+ clearTimeout(window.toastTimer);
+ window.toastTimer=setTimeout(()=>toast.style.display="none",2200);
+}
+
+// ADD TO CART
+function addToCart(name,price){
+ const found=cart.find(item=>item.name===name);
+ if(found)found.quantity++;
+ else cart.push({name,price,quantity:1});
+ renderCart();
+ showToast(name+" added to cart!");
+}
+
+// DISPLAY CART
+function renderCart(){
+ const container=document.getElementById("cartItems");
+ const count=cart.reduce((sum,item)=>sum+item.quantity,0);
+ const total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+
+ document.getElementById("cartCount").textContent=count;
+ document.getElementById("cartTotal").textContent="₹"+total.toLocaleString("en-IN");
+
+ if(cart.length===0){
+  container.innerHTML='<p class="empty-cart">Your cart is empty.</p>';
+  return;
+ }
+
+ container.innerHTML=cart.map((item,index)=>`
+  <div class="cart-item">
+   <div>
+    <h4>${item.name}</h4>
+    <p>₹${item.price.toLocaleString("en-IN")}</p>
+   </div>
+   <div class="quantity">
+    <button onclick="changeQuantity(${index},-1)">−</button>
+    <span>${item.quantity}</span>
+    <button onclick="changeQuantity(${index},1)">+</button>
+   </div>
+  </div>
+ `).join("");
+}
+
+// CHANGE QUANTITY
+function changeQuantity(index,change){
+ cart[index].quantity+=change;
+ if(cart[index].quantity<=0)cart.splice(index,1);
+ renderCart();
+}
+
+// OPEN AND CLOSE CART
+function openCart(){
+ document.getElementById("cartOverlay").style.display="flex";
+}
+
+function closeCart(){
+ document.getElementById("cartOverlay").style.display="none";
+}
+
+// PRODUCT VIEW
+function openProductView(product){
+ document.getElementById("viewProductImage").src=product.image;
+ document.getElementById("viewProductName").textContent=product.name;
+ document.getElementById("viewProductPrice").textContent="₹"+product.price.toLocaleString("en-IN");
+ document.getElementById("viewProductCategory").textContent=product.category;
+
+ document.getElementById("viewAddCart").onclick=()=>{
+  addToCart(product.name,product.price);
+ };
+
+ document.getElementById("viewBuyNow").onclick=()=>{
+  addToCart(product.name,product.price);
+  closeProductView();
+  openCart();
+ };
+
+ document.getElementById("productModal").style.display="flex";
+}
+
+function closeProductView(){
+ document.getElementById("productModal").style.display="none";
+}
+
+// CLICK PRODUCT IMAGE AND NAME
+document.querySelectorAll(".product-card").forEach((card,index)=>{
+
+ card.querySelector(".product-image img").addEventListener("click",()=>{
+  openProductView(products[index]);
+ });
+
+ card.querySelector(".product-info h3").addEventListener("click",()=>{
+  openProductView(products[index]);
+ });
+
+ // WISHLIST
+ const heart=card.querySelector(".wishlist");
+
+ heart.addEventListener("click",()=>{
+  heart.classList.toggle("liked");
+
+  heart.innerHTML=heart.classList.contains("liked")
+   ?'<i class="fa-solid fa-heart"></i>'
+   :'<i class="fa-regular fa-heart"></i>';
+ });
+});
+
+// SEARCH PRODUCTS
+document.getElementById("searchInput").addEventListener("input",function(){
+
+ const term=this.value.toLowerCase().trim();
+
+ document.querySelectorAll(".product-card").forEach(card=>{
+  card.style.display=card.dataset.name.includes(term)?"":"none";
+ });
+
+});
+
+// CHECKOUT DEMO
+function checkout(){
+
+ if(cart.length===0){
+  showToast("Your cart is empty.");
+  return;
+ }
+
+ const total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+
+ alert(
+  "Demo Checkout\n"+
+  "Items: "+cart.reduce((sum,item)=>sum+item.quantity,0)+
+  "\nTotal: ₹"+total.toLocaleString("en-IN")+
+  "\n\nConnect a payment gateway and backend to accept real orders."
+);
+
+}
+</script>
+
+</body>
+</html>
